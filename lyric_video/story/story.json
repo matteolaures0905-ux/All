@@ -1,0 +1,163 @@
+[
+ {
+  "start": 0.35,
+  "end": 2.85,
+  "scene": "room",
+  "action": "st1",
+  "text": "j'ai failli envoyer *800* balles à ma mère…"
+ },
+ {
+  "start": 2.87,
+  "end": 4.59,
+  "scene": "room",
+  "action": "st2",
+  "text": "sauf que c'était pas *MA MÈRE*."
+ },
+ {
+  "start": 4.61,
+  "end": 6.34,
+  "scene": "room",
+  "action": "st3",
+  "text": "mardi soir, mon tel *SONNE*."
+ },
+ {
+  "start": 6.36,
+  "end": 8.48,
+  "scene": "room",
+  "action": "st4",
+  "text": "numéro *INCONNU*. je décroche."
+ },
+ {
+  "start": 8.5,
+  "end": 11.26,
+  "scene": "room",
+  "action": "st5",
+  "text": "et là, j'entends ma mère. elle *PLEURE*."
+ },
+ {
+  "start": 11.28,
+  "end": 14.53,
+  "scene": "street",
+  "action": "st6",
+  "text": "elle a eu un *ACCIDENT*. il faut payer."
+ },
+ {
+  "start": 14.55,
+  "end": 16.65,
+  "scene": "roof",
+  "action": "st7",
+  "text": "c'était *SA* voix, frère. tout."
+ },
+ {
+  "start": 16.67,
+  "end": 18.64,
+  "scene": "alley",
+  "action": "st8",
+  "text": "mais c'est là que ça devient *BIZARRE*…"
+ },
+ {
+  "start": 18.66,
+  "end": 21.85,
+  "scene": "park",
+  "action": "st9",
+  "text": "elle m'appelle par mon *SURNOM* d'enfance."
+ },
+ {
+  "start": 21.87,
+  "end": 23.94,
+  "scene": "park",
+  "action": "st10",
+  "text": "personne le connaît. à part *ELLE*."
+ },
+ {
+  "start": 23.96,
+  "end": 25.63,
+  "scene": "street",
+  "action": "st11",
+  "text": "donc j'ouvre mon appli de *BANQUE*…"
+ },
+ {
+  "start": 25.65,
+  "end": 27.85,
+  "scene": "street",
+  "action": "st12",
+  "text": "et ça, c'était même pas le *PIRE*."
+ },
+ {
+  "start": 27.87,
+  "end": 31.87,
+  "scene": "room",
+  "action": "st13",
+  "text": "elle a pas dit bonjour à mon *CHIEN*."
+ },
+ {
+  "start": 31.89,
+  "end": 34.33,
+  "scene": "room",
+  "action": "st14",
+  "text": "alors je demande : le nom de *MAMIE* ?"
+ },
+ {
+  "start": 34.35,
+  "end": 36.21,
+  "scene": "room",
+  "action": "st15",
+  "text": "*SILENCE*."
+ },
+ {
+  "start": 36.23,
+  "end": 37.31,
+  "scene": "room",
+  "action": "st16",
+  "text": "et elle *RACCROCHE*."
+ },
+ {
+  "start": 37.33,
+  "end": 41.48,
+  "scene": "room",
+  "action": "st17",
+  "text": "ma vraie mère ? elle va très *BIEN*."
+ },
+ {
+  "start": 41.5,
+  "end": 42.6,
+  "scene": "room",
+  "action": "st18",
+  "text": "elle m'a jamais *APPELÉ*."
+ },
+ {
+  "start": 42.62,
+  "end": 44.71,
+  "scene": "room",
+  "action": "st19",
+  "text": "mais ce qu'elle m'a dit après… j'en ai pas *DORMI*."
+ },
+ {
+  "start": 44.73,
+  "end": 48.65,
+  "scene": "room",
+  "action": "st20",
+  "text": "« ce matin, quelqu'un m'a appelée *MOI*… »"
+ },
+ {
+  "start": 48.67,
+  "end": 49.49,
+  "scene": "roof",
+  "action": "st21",
+  "text": "« …avec *TA* voix. »"
+ },
+ {
+  "start": 49.51,
+  "end": 51.23,
+  "scene": "alley",
+  "action": "st22",
+  "text": "du coup… qui a enregistré nos *VOIX* ?"
+ },
+ {
+  "start": 51.25,
+  "end": 54.29,
+  "scene": "roof",
+  "action": "st23",
+  "text": "vous auriez *CAPTÉ* avant moi ?"
+ }
+]

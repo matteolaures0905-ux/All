@@ -60,10 +60,12 @@ def load_lyrics(path, offset):
         words = []
         times = item.get("words")
         for i, w in enumerate(raw):
-            emph = w.startswith("*") and w.endswith("*") and len(w) > 2
-            w = w.strip("*")
+            m = re.match(r"^([^\w*]*)\*(.+)\*([^\w*]*)$", w)   # gere "*MOT*." ou "«*MOT*"
+            emph = bool(m)
+            core = m.group(2) if m else w.strip("*")
+            disp = (m.group(1) + core + m.group(3)) if m else core
             t = times[i] - offset if times and i < len(times) else s + (e - s) * 0.85 * i / max(1, len(raw))
-            words.append({"text": w.upper(), "t": t, "emph": emph})
+            words.append({"text": core.upper(), "disp": disp.upper(), "t": t, "emph": emph})
         lines.append({"start": s, "end": e, "words": words})
     return lines
 

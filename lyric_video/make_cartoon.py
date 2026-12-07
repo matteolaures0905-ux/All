@@ -260,7 +260,7 @@ def draw_extra(d, cx, gy, s, shade, t, ph, look=0.0, arms=False):
 def wrap(words, f, maxw):
     rows, cur = [], []
     for w in words:
-        test = " ".join(x["text"] for x in cur + [w])
+        test = " ".join(x.get("disp", x["text"]) for x in cur + [w])
         if cur and f.getlength(test) > maxw:
             rows.append(cur); cur = [w]
         else:
@@ -281,7 +281,7 @@ def draw_lyrics(frame, line, t, pulse):
     y = 250 - (len(rows) - 1) * size * 0.62
     out = min(1, max(0, (t - (line["end"] - 0.15)) / 0.15))
     for row in rows:
-        total = f.getlength(" ".join(w["text"] for w in row))
+        total = f.getlength(" ".join(w.get("disp", w["text"]) for w in row))
         x = (W - total) / 2
         for w in row:
             on = t >= w["t"]
@@ -290,9 +290,10 @@ def draw_lyrics(frame, line, t, pulse):
             lift = -10 * (1 - min(1, age / 0.12)) if 0 <= age < 0.12 else 0
             if out:
                 col = tuple(int(c * (1 - out) + 40 * out) for c in col)
-            d.text((x + 4, y + 6 + lift), w["text"], font=f, fill=(0, 0, 0))
-            d.text((x, y + lift), w["text"], font=f, fill=col)
-            x += f.getlength(w["text"] + " ")
+            txt = w.get("disp", w["text"])
+            d.text((x + 4, y + 6 + lift), txt, font=f, fill=(0, 0, 0))
+            d.text((x, y + lift), txt, font=f, fill=col)
+            x += f.getlength(txt + " ")
         y += size * 1.25
     # mot fort en grand
     for w in emph:
